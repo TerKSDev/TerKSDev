@@ -24,9 +24,9 @@
 
 ## ✨ About Me
 
-- 🌏 I'm a **Junior Full-Stack Developer** based in **Malaysia**.
-- 🏫 Currently continue studying **Bachelor's Degree**.
-- 🔭 Currently deep diving into **Next.js** and **TypeScript**.
+- 🌏 A **Junior Full-Stack Developer** based in **Malaysia**.
+- 🏫 Currently studying **Bachelor's Degree**.
+- 🔭 Deep diving into **Next.js** and **Rust**.
 - 🌱 Exploring **AWS Cloud** and interested in **system design** and **developer tooling**.
 - 💡 Passionate about **CLI tools**, **API design**, and building things that improve developer experience.
 - 🤝 Open to **collaboration** on interesting open-source projects.
